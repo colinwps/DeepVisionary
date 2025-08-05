@@ -1,0 +1,6 @@
+torch>=1.9.0
+torchvision>=0.10.0
+numpy>=1.19.0
+opencv-python>=4.5.0
+pyyaml>=5.4.0
+Torchvision >= 0.10.0

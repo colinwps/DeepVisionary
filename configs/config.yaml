@@ -1,0 +1,19 @@
+model:
+  name: yolo
+  backbone: resnet18
+  num_classes: 80
+  input_size: [416, 416]
+  anchors: [[10,13], [16,30], [33,23], [30,61], [62,45], [59,119], [116,90], [156,198], [373,326]]
+  anchor_masks: [[6,7,8], [3,4,5], [0,1,2]]
+
+training:
+  batch_size: 16
+  epochs: 100
+  learning_rate: 0.001
+  weight_decay: 0.0005
+  device: cuda
+
+data:
+  train_path: data/annotations/train.json
+  val_path: data/annotations/val.json
+  img_dir: data/images/
